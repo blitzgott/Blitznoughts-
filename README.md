@@ -1,12 +1,12 @@
-# Dreadnoughts 40k
+# Blitznoughts
 
-A free RimWorld 1.7 mod that seals your dying colonists in iron and sends them back out to fight.
+A free RimWorld 1.7 mod, inspired by Warhammer 40k, that seals your dying colonists in iron and sends them back out to fight.
 
 ![Walkers marching, leaping, firing and swinging an axe](docs/showcase.gif)
 
 *Animated preview made from the mod's own art, not game footage.*
 
-**[Download the latest version](https://github.com/blitzgott/Blitznoughts-/releases)** (pick the `Dreadnoughts40k` zip under Assets)
+**[Download the latest version](https://github.com/blitzgott/Blitznoughts-/releases)** (pick the `Blitznoughts` zip under Assets)
 
 If no version is listed there yet, use the green **Code** button above and choose **Download ZIP**. It holds the same mod, plus the pictures on this page.
 
@@ -16,9 +16,9 @@ If no version is listed there yet, use the green **Code** button above and choos
 
 1. Get [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest). No DLC is needed.
 2. Unzip the download into RimWorld's `Mods` folder, so that you get `Mods/Dreadnoughts40k/About`. If you used the Code button, rename the unzipped folder to `Dreadnoughts40k`.
-3. Turn on Harmony and Dreadnoughts 40k in the mod list, with Harmony first, and restart the game.
+3. Turn on Harmony and Blitznoughts in the mod list, with Harmony first, and restart the game.
 
-To update, delete the old `Dreadnoughts40k` folder before you unzip the new one.
+To update, delete the old `Dreadnoughts40k` folder before you unzip the new one. The mod used to be called Dreadnoughts 40k, and its folder keeps that name so that saves and mod lists still work.
 
 ## How it works
 
@@ -55,7 +55,7 @@ Dreadnoughts have their own sounds for footsteps, weapons, the claw crush, the j
 
 Pick main, trim and glow colors and one of 11 emblems, or start from one of ten ready-made schemes.
 
-Walker size and every weapon, accuracy, armor and health value can be changed under Options > Mod options > Dreadnoughts 40k.
+Walker size and every weapon, accuracy, armor and health value can be changed under Options > Mod options > Blitznoughts.
 
 ## Sound credits
 

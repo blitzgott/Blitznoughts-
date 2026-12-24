@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Dreadnoughts 40k</name>
+  <name>Blitznoughts</name>
   <author>Blitz</author>
   <packageId>Blitz.Dreadnoughts40k</packageId>
-  <modVersion>0.42.0</modVersion>
+  <modVersion>0.42.1</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
