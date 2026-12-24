@@ -139,7 +139,7 @@
         <grains>
           <li Class="AudioGrain_Clip"><clipPath>DN40k/twin_lascannon_shot</clipPath></li>
         </grains>
-        <volumeRange>45~45</volumeRange>
+        <volumeRange>34~34</volumeRange>
         <pitchRange>0.97~1.03</pitchRange>
       </li>
     </subSounds>
@@ -173,7 +173,7 @@
         <grains>
           <li Class="AudioGrain_Clip"><clipPath>DN40k/plasma_cannon_shot</clipPath></li>
         </grains>
-        <volumeRange>42~42</volumeRange>
+        <volumeRange>36~36</volumeRange>
         <pitchRange>0.97~1.03</pitchRange>
       </li>
     </subSounds>
@@ -194,7 +194,7 @@
         <grains>
           <li Class="AudioGrain_Clip"><clipPath>DN40k/plasma_cannon_charge_3s</clipPath></li>
         </grains>
-        <volumeRange>28~28</volumeRange>
+        <volumeRange>22~22</volumeRange>
         <pitchRange>1~1</pitchRange>
       </li>
     </subSounds>
