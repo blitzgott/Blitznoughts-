@@ -10,7 +10,7 @@ A free RimWorld 1.7 mod that seals your dying colonists in iron and sends them b
 
 If no version is listed there yet, use the green **Code** button above and choose **Download ZIP**. It holds the same mod, plus the pictures on this page.
 
-> **Still in development.** The newest features and the balance have not been played through in the game yet. Expect bugs and changing numbers, and back up your save first.
+> **Still in development.** The newest features, the sounds and the balance have not been played through in the game yet. Expect bugs and changing numbers, and back up your save first.
 
 ## Install
 
@@ -47,11 +47,25 @@ All gear you fit shows on the walker.
 - **Energy shields:** mourning veil, black pall. The wearer can still shoot.
 - **Plating:** kilnbone, gravelock
 
+## Sound
+
+Dreadnoughts have their own sounds for footsteps, weapons, the claw crush, the jump pack and energy shields.
+
 ## Paint and options
 
 Pick main, trim and glow colors and one of 11 emblems, or start from one of ten ready-made schemes.
 
 Walker size and every weapon, accuracy, armor and health value can be changed under Options > Mod options > Dreadnoughts 40k.
+
+## Sound credits
+
+Some sounds use these recordings from Freesound, cut, repitched and mixed for this mod. All are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- ["electric woosh"](https://freesound.org/s/446383/) by HadaHector, which includes "WOOSH WOBBLE.wav" by SkyernAklea: lightning claw
+- ["electric zap.aiff"](https://freesound.org/s/315918/) by bevibeldesign: lightning claw, power axe, shield breaking
+- ["Headshot 2"](https://freesound.org/s/470586/) by SilverIllusionist: claw crush
+- ["glass.wav"](https://freesound.org/s/84536/) by cmusounddesign: shield breaking
+- ["Cracking/Crunching, A.wav"](https://freesound.org/s/333818/) by InspectorJ: claw crush
 
 ## Found a bug?
 

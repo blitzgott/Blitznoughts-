@@ -11,6 +11,7 @@
       <drawSize>1.4</drawSize>
     </graphicData>
     <soundInteract>Interact_Rifle</soundInteract>
+    <meleeHitSound>DN40k_IronFist</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponClasses><li>RangedHeavy</li></weaponClasses>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
@@ -44,8 +45,7 @@
         <range>32.9</range>
         <burstShotCount>16</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>Shot_Minigun</soundCast>
-        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <soundCast>DN40k_AssaultCannonShot</soundCast>
         <muzzleFlashScale>0</muzzleFlashScale>
       </li>
     </verbs>
@@ -58,7 +58,7 @@
         <cooldownTime>2.4</cooldownTime>
       </li>
     </tools>
-    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/AssaultCannon</partPath><charge><style>Spin</style><along>63</along><across>0</across><apart>0</apart><size>30</size><fire>true</fire></charge></li></modExtensions>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/AssaultCannon</partPath><charge><style>Spin</style><along>63</along><across>0</across><apart>0</apart><size>30</size><fire>true</fire></charge><burstEndSound>DN40k_AssaultCannonTail</burstEndSound></li></modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
@@ -91,6 +91,7 @@
       <drawSize>1.4</drawSize>
     </graphicData>
     <soundInteract>Interact_Rifle</soundInteract>
+    <meleeHitSound>DN40k_IronFist</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponClasses><li>RangedHeavy</li></weaponClasses>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
@@ -124,8 +125,6 @@
         <range>14.9</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>Shot_IncendiaryLauncher</soundCast>
-        <soundCastTail>GunTail_Medium</soundCastTail>
         <muzzleFlashScale>0</muzzleFlashScale>
         <forcedMissRadius>1.1</forcedMissRadius>
       </li>
@@ -139,7 +138,7 @@
         <cooldownTime>2.4</cooldownTime>
       </li>
     </tools>
-    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/HeavyFlamer</partPath><nozzle><south>(21.2,58.3)</south><east>(62.0,0.0)</east><north>(-21.2,58.3)</north><pilot>11</pilot></nozzle><charge><style>Flame</style><along>64</along><across>0</across><apart>0</apart><size>40</size><fire>true</fire></charge></li></modExtensions>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/HeavyFlamer</partPath><nozzle><south>(21.2,58.3)</south><east>(62.0,0.0)</east><north>(-21.2,58.3)</north><pilot>11</pilot></nozzle><charge><style>Flame</style><along>64</along><across>0</across><apart>0</apart><size>40</size><fire>true</fire></charge><burstSound>DN40k_HeavyFlamer</burstSound></li></modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="BaseBullet">
@@ -176,6 +175,7 @@
       <drawSize>1.4</drawSize>
     </graphicData>
     <soundInteract>Interact_Rifle</soundInteract>
+    <meleeHitSound>DN40k_IronFist</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponClasses><li>RangedHeavy</li></weaponClasses>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
@@ -209,8 +209,7 @@
         <range>40.9</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
-        <soundCast>Shot_ChargeRifle</soundCast>
-        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <soundCast>DN40k_TwinLascannon</soundCast>
         <muzzleFlashScale>0</muzzleFlashScale>
       </li>
     </verbs>
@@ -256,6 +255,7 @@
       <drawSize>1.4</drawSize>
     </graphicData>
     <soundInteract>Interact_Rifle</soundInteract>
+    <meleeHitSound>DN40k_IronFist</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponClasses><li>RangedHeavy</li></weaponClasses>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
@@ -289,8 +289,7 @@
         <range>14.9</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>Shot_ChargeBlaster</soundCast>
-        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <soundCast>DN40k_MultiMelta</soundCast>
         <muzzleFlashScale>0</muzzleFlashScale>
       </li>
     </verbs>
@@ -336,6 +335,7 @@
       <drawSize>1.4</drawSize>
     </graphicData>
     <soundInteract>Interact_Rifle</soundInteract>
+    <meleeHitSound>DN40k_IronFist</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponClasses><li>RangedHeavy</li></weaponClasses>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
@@ -369,8 +369,8 @@
         <range>30.9</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>Shot_ChargeBlaster</soundCast>
-        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <soundCast>DN40k_PlasmaCannon</soundCast>
+        <soundAiming>DN40k_PlasmaCharge</soundAiming>
         <muzzleFlashScale>0</muzzleFlashScale>
         <forcedMissRadius>1.1</forcedMissRadius>
       </li>
@@ -416,6 +416,7 @@
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.4</drawSize>
     </graphicData>
+    <meleeHitSound>DN40k_LightningClaw</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
     <statBases>
@@ -462,6 +463,7 @@
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.4</drawSize>
     </graphicData>
+    <meleeHitSound>DN40k_PowerAxe</meleeHitSound>
     <techLevel>Spacer</techLevel>
     <weaponTags><li>DN40kDreadnought</li></weaponTags>
     <statBases>

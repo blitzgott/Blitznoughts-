@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- one for each foot that lands. At high game speed new steps cut off the oldest ones -->
+  <SoundDef>
+    <defName>DN40k_Footstep</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/walk_step_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/walk_step_2</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/walk_step_3</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/walk_step_4</clipPath></li>
+        </grains>
+        <volumeRange>13~16</volumeRange>
+        <pitchRange>0.96~1.04</pitchRange>
+        <distRange>20~55</distRange>
+        <repeatMode>NeverTwice</repeatMode>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- the four moments of the lightning claw's crush -->
+  <SoundDef>
+    <defName>DN40k_CrushGrab</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/crush_1_grab</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_CrushSqueeze</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/crush_2_squeeze</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_CrushBreak</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/crush_3_crush</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_CrushDrop</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/crush_4_drop</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- guns: one for each shot -->
+  <SoundDef>
+    <defName>DN40k_AssaultCannonShot</defName>
+    <context>MapOnly</context>
+    <maxVoices>8</maxVoices>
+    <maxSimultaneous>4</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/assault_cannon_shot</clipPath></li>
+        </grains>
+        <volumeRange>32~32</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- once, after the last shot of a burst -->
+  <SoundDef>
+    <defName>DN40k_AssaultCannonTail</defName>
+    <context>MapOnly</context>
+    <maxVoices>2</maxVoices>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/assault_cannon_tail</clipPath></li>
+        </grains>
+        <volumeRange>30~30</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_TwinLascannon</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/twin_lascannon_shot</clipPath></li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_MultiMelta</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/multi_melta</clipPath></li>
+        </grains>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_PlasmaCannon</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/plasma_cannon_shot</clipPath></li>
+        </grains>
+        <volumeRange>42~42</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- plays while the plasma cannon aims, and stops when it does. The game speeds it up or slows it down to fit the aim.
+       The recording lasts 3 seconds, the cannon's normal aim, and then goes silent for a while so that it doesn't start again -->
+  <SoundDef>
+    <defName>DN40k_PlasmaCharge</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/plasma_cannon_charge_3s</clipPath></li>
+        </grains>
+        <volumeRange>28~28</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- once for a whole burst -->
+  <SoundDef>
+    <defName>DN40k_HeavyFlamer</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/heavy_flamer</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- one for each rocket -->
+  <SoundDef>
+    <defName>DN40k_CycloneMissile</defName>
+    <context>MapOnly</context>
+    <maxVoices>6</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/cyclone_missile</clipPath></li>
+        </grains>
+        <volumeRange>36~36</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_JumpTakeoff</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/jump_pack_takeoff</clipPath></li>
+        </grains>
+        <volumeRange>45~45</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_JumpLanding</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/jump_pack_landing</clipPath></li>
+        </grains>
+        <volumeRange>48~48</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- blows that hit -->
+  <SoundDef>
+    <defName>DN40k_LightningClaw</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/lightning_claw</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_PowerAxe</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/power_axe</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_IronFist</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/iron_fist</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>0.97~1.03</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- energy shields: a shot soaked up, and the shield breaking -->
+  <SoundDef>
+    <defName>DN40k_ShieldHit</defName>
+    <context>MapOnly</context>
+    <maxVoices>4</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/shield_hit</clipPath></li>
+        </grains>
+        <volumeRange>40~40</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_ShieldDown</defName>
+    <context>MapOnly</context>
+    <maxVoices>2</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/shield_down</clipPath></li>
+        </grains>
+        <volumeRange>60~60</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

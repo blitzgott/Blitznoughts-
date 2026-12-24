@@ -66,8 +66,8 @@
         <warmupTime>0.8</warmupTime>
         <range>18.9</range>
         <requireLineOfSight>true</requireLineOfSight>
-        <soundCast>Shot_IncendiaryLauncher</soundCast>
-        <soundLanding>Explosion_FirefoamPopper</soundLanding>
+        <soundCast>DN40k_JumpTakeoff</soundCast>
+        <soundLanding>DN40k_JumpLanding</soundLanding>
         <targetParams>
           <canTargetLocations>true</canTargetLocations>
           <canTargetPawns>false</canTargetPawns>
@@ -208,7 +208,7 @@
         <stopBurstWithoutLos>false</stopBurstWithoutLos>
         <!-- the salvo has its own places to land; the game only wants to see this on anything that explodes -->
         <forcedMissRadius>1.5</forcedMissRadius>
-        <soundCast>InfernoCannon_Fire</soundCast>
+        <soundCast>DN40k_CycloneMissile</soundCast>
         <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
       </li>
     </verbs>
