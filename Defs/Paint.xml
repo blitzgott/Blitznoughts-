@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_NailedEye</defName>
+    <label>nailed eye</label>
+    <texPath>Things/Pawn/DN40k/Emblems/NailedEye</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_DrownedBell</defName>
+    <label>drowned bell</label>
+    <texPath>Things/Pawn/DN40k/Emblems/DrownedBell</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_LastCandle</defName>
+    <label>last candle</label>
+    <texPath>Things/Pawn/DN40k/Emblems/LastCandle</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_BareRibs</defName>
+    <label>bare ribs</label>
+    <texPath>Things/Pawn/DN40k/Emblems/BareRibs</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_SaltHook</defName>
+    <label>salt hook</label>
+    <texPath>Things/Pawn/DN40k/Emblems/SaltHook</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_ThornRing</defName>
+    <label>thorn ring</label>
+    <texPath>Things/Pawn/DN40k/Emblems/ThornRing</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_ColdFurnace</defName>
+    <label>cold furnace</label>
+    <texPath>Things/Pawn/DN40k/Emblems/ColdFurnace</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_PaleMoth</defName>
+    <label>pale moth</label>
+    <texPath>Things/Pawn/DN40k/Emblems/PaleMoth</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_HollowCoin</defName>
+    <label>hollow coin</label>
+    <texPath>Things/Pawn/DN40k/Emblems/HollowCoin</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_Gallows</defName>
+    <label>gallows</label>
+    <texPath>Things/Pawn/DN40k/Emblems/Gallows</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerEmblemDef>
+    <defName>DN40k_Emblem_BlackWater</defName>
+    <label>black water</label>
+    <texPath>Things/Pawn/DN40k/Emblems/BlackWater</texPath>
+  </Dreadnoughts40k.WalkerEmblemDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Default_Gibbet</defName>
+    <label>bare iron</label>
+    <description>Raw plate and a rusted yoke. How a gibbet walker leaves the forge.</description>
+    <main>(122,114,106)</main>
+    <trim>(140,84,52)</trim>
+    <glow>(255,150,60)</glow>
+    <emblem>DN40k_Emblem_NailedEye</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Default_Palewidow</defName>
+    <label>verdigris</label>
+    <description>Green iron gone sour. How a palewidow leaves the forge.</description>
+    <main>(104,138,120)</main>
+    <trim>(176,132,104)</trim>
+    <glow>(150,255,170)</glow>
+    <emblem>DN40k_Emblem_NailedEye</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Default_Cairnback</defName>
+    <label>old oxblood</label>
+    <description>Lead paint the color of a dried wound. How a cairnback leaves the forge.</description>
+    <main>(108,62,56)</main>
+    <trim>(150,134,108)</trim>
+    <glow>(255,70,46)</glow>
+    <emblem>DN40k_Emblem_NailedEye</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Thornwake</defName>
+    <label>the Thornwake</label>
+    <description>They walk through the wire first so that others need not.</description>
+    <main>(44,92,54)</main>
+    <trim>(196,122,118)</trim>
+    <glow>(255,110,150)</glow>
+    <emblem>DN40k_Emblem_ThornRing</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_DrownedVigil</defName>
+    <label>the Drowned Vigil</label>
+    <description>They keep watch over a harbor that no longer exists. The bell still rings under the water.</description>
+    <main>(36,54,112)</main>
+    <trim>(172,120,84)</trim>
+    <glow>(160,232,240)</glow>
+    <emblem>DN40k_Emblem_DrownedBell</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_HollowTithe</defName>
+    <label>the Hollow Tithe</label>
+    <description>One in ten is owed. They have never stopped collecting.</description>
+    <main>(150,20,36)</main>
+    <trim>(84,134,134)</trim>
+    <glow>(255,90,60)</glow>
+    <emblem>DN40k_Emblem_HollowCoin</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Mothlight</defName>
+    <label>the Mothlight Host</label>
+    <description>They come to any light, and the light does not last.</description>
+    <main>(108,52,140)</main>
+    <trim>(166,186,122)</trim>
+    <glow>(206,255,110)</glow>
+    <emblem>DN40k_Emblem_PaleMoth</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_LastFurnace</defName>
+    <label>the Last Furnace</label>
+    <description>When the fuel ran out, they found other things to burn.</description>
+    <main>(224,176,40)</main>
+    <trim>(92,72,108)</trim>
+    <glow>(255,240,180)</glow>
+    <emblem>DN40k_Emblem_ColdFurnace</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Saltgrave</defName>
+    <label>the Saltgrave Wardens</label>
+    <description>They bury their dead in salt so that they can be used again.</description>
+    <main>(122,78,44)</main>
+    <trim>(120,172,164)</trim>
+    <glow>(255,222,110)</glow>
+    <emblem>DN40k_Emblem_SaltHook</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_Blackwater</defName>
+    <label>the Blackwater Oath</label>
+    <description>Sworn in the dark, on something that moved under the surface.</description>
+    <main>(42,100,176)</main>
+    <trim>(40,40,46)</trim>
+    <glow>(120,220,255)</glow>
+    <emblem>DN40k_Emblem_BlackWater</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_AshenChoir</defName>
+    <label>the Ashen Choir</label>
+    <description>Painted with the ashes of their own dead. One candle is always left burning.</description>
+    <main>(50,49,54)</main>
+    <trim>(178,104,62)</trim>
+    <glow>(255,150,70)</glow>
+    <emblem>DN40k_Emblem_LastCandle</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_MarrowCourt</defName>
+    <label>the Marrow Court</label>
+    <description>Judges, once. They wear the ribs of the last man they acquitted.</description>
+    <main>(190,174,130)</main>
+    <trim>(62,118,102)</trim>
+    <glow>(196,150,255)</glow>
+    <emblem>DN40k_Emblem_BareRibs</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+  <Dreadnoughts40k.WalkerPaintSchemeDef>
+    <defName>DN40k_Paint_WinterGallows</defName>
+    <label>the Winter Gallows</label>
+    <description>Frost on the rope, frost on the plate. No appeal is heard after the first snow.</description>
+    <main>(182,176,208)</main>
+    <trim>(178,108,66)</trim>
+    <glow>(120,220,255)</glow>
+    <emblem>DN40k_Emblem_Gallows</emblem>
+  </Dreadnoughts40k.WalkerPaintSchemeDef>
+
+</Defs>

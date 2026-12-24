@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ApparelLayerDef>
+    <defName>DN40k_Layer_Back</defName>
+    <label>dreadnought back</label>
+    <drawOrder>290</drawOrder>
+  </ApparelLayerDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_JumpPack</defName>
+    <label>ascension furnace</label>
+    <description>Two furnaces bolted to the spine, pointed at the ground. For a few seconds the walker is weightless. Then it is not, and neither is whatever it lands on.\n\nOnly a dreadnought can carry it. Leaps up to 18 cells over anything in the way that can be seen past, and comes down hard enough to break whatever is in the 3 by 3 tiles where it lands, friend or foe. Enemies close by are stunned. Holds two leaps and regains one every 40 seconds.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/JumpPack</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <statBases>
+      <Flammability>0</Flammability>
+      <EquipDelay>6</EquipDelay>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>20</Mass>
+      <MaxHitPoints>250</MaxHitPoints>
+    </statBases>
+    <costList><Plasteel>200</Plasteel><Chemfuel>160</Chemfuel><ComponentSpacer>8</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedPack</unfinishedThingDef>
+      <researchPrerequisite>DN40k_JumpPackResearch</researchPrerequisite>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>DN40k_Layer_Back</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_SelfCharging">
+        <maxCharges>2</maxCharges>
+        <ticksPerCharge>2400</ticksPerCharge>
+        <chargeNoun>leap</chargeNoun>
+        <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+      </li>
+    </comps>
+    <verbs>
+      <li>
+        <verbClass>Dreadnoughts40k.Verb_WalkerJump</verbClass>
+        <label>leap</label>
+        <commandIcon>Things/Item/DN40k/JumpPack</commandIcon>
+        <violent>false</violent>
+        <hasStandardCommand>true</hasStandardCommand>
+        <onlyManualCast>true</onlyManualCast>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <warmupTime>0.8</warmupTime>
+        <range>18.9</range>
+        <requireLineOfSight>true</requireLineOfSight>
+        <soundCast>Shot_IncendiaryLauncher</soundCast>
+        <soundLanding>Explosion_FirefoamPopper</soundLanding>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>false</canTargetPawns>
+          <canTargetBuildings>false</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>JumpPack</part><partPath>Things/Pawn/DN40k/Fittings/JumpPack</partPath></li></modExtensions>
+  </ThingDef>
+
+  <ApparelLayerDef>
+    <defName>DN40k_Layer_Guard</defName>
+    <label>dreadnought shield arm</label>
+    <drawOrder>260</drawOrder>
+  </ApparelLayerDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_TombShield</defName>
+    <label>sepulcher door</label>
+    <description>The round door of a tomb, wide enough to hide a walker's side, with a bar behind its middle for an iron hand to hold. The skull chained across it belonged to something the door was meant to keep out.\n\nOnly a dreadnought can carry it. Has a 40% chance to stop any melee blow or shot from in front. It does not stop fire or explosions. Every block wears it down until it breaks. Slows the walker a little.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/TombShield</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <statBases>
+      <Flammability>0</Flammability>
+      <EquipDelay>6</EquipDelay>
+      <WorkToMake>25000</WorkToMake>
+      <Mass>30</Mass>
+      <MaxHitPoints>1250</MaxHitPoints>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.2</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>120</Plasteel><Steel>240</Steel></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedPack</unfinishedThingDef>
+      <researchPrerequisite>DN40k_TombShieldResearch</researchPrerequisite>
+      <skillRequirements><Crafting>8</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Arms</li></bodyPartGroups>
+      <layers><li>DN40k_Layer_Guard</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Toughened"><oldHitPoints>500</oldHitPoints></li>
+      <li Class="Dreadnoughts40k.CompProperties_SolidShield">
+        <blockChance>0.4</blockChance>
+        <wearPerDamage>0.15</wearPerDamage>
+      </li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Guard</part><partPath>Things/Pawn/DN40k/Fittings/TombShield</partPath></li></modExtensions>
+  </ThingDef>
+
+  <ApparelLayerDef>
+    <defName>DN40k_Layer_Rack</defName>
+    <label>dreadnought shoulder</label>
+    <drawOrder>280</drawOrder>
+  </ApparelLayerDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_RocketSalvo</defName>
+    <label>cyclone missile launcher</label>
+    <description>Six missiles in an iron box, bolted to the shoulder. They scream on the way out, all in different keys.\n\nOnly a dreadnought can carry it. Fires six explosive missiles over the walker's shoulder, whatever its arm weapon is. They spread out in a cone and hit everyone in it, friends too. Holds one salvo and is ready again after 60 seconds.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/RocketSalvo</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <statBases>
+      <Flammability>0</Flammability>
+      <EquipDelay>6</EquipDelay>
+      <WorkToMake>40000</WorkToMake>
+      <Mass>25</Mass>
+      <MaxHitPoints>250</MaxHitPoints>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+    </statBases>
+    <costList><Plasteel>160</Plasteel><Chemfuel>120</Chemfuel><ComponentIndustrial>12</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedPack</unfinishedThingDef>
+      <researchPrerequisite>DN40k_RocketSalvoResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Shoulders</li></bodyPartGroups>
+      <layers><li>DN40k_Layer_Rack</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_SelfCharging">
+        <maxCharges>1</maxCharges>
+        <ticksPerCharge>3600</ticksPerCharge>
+        <chargeNoun>salvo</chargeNoun>
+        <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+      </li>
+    </comps>
+    <verbs>
+      <li>
+        <verbClass>Dreadnoughts40k.Verb_WalkerSalvo</verbClass>
+        <label>missile salvo</label>
+        <commandIcon>Things/Item/DN40k/RocketSalvo</commandIcon>
+        <hasStandardCommand>true</hasStandardCommand>
+        <onlyManualCast>true</onlyManualCast>
+        <defaultProjectile>DN40k_Proj_RocketSalvo</defaultProjectile>
+        <warmupTime>2</warmupTime>
+        <minRange>5.9</minRange>
+        <range>30.9</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <stopBurstWithoutLos>false</stopBurstWithoutLos>
+        <!-- the salvo has its own places to land; the game only wants to see this on anything that explodes -->
+        <forcedMissRadius>1.5</forcedMissRadius>
+        <soundCast>InfernoCannon_Fire</soundCast>
+        <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
+      </li>
+    </verbs>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Rack</part><partPath>Things/Pawn/DN40k/Fittings/RocketSalvo</partPath><nozzle><south>(0,-3.5)</south><east>(33,-2)</east><north>(0,-12)</north><pilot>0</pilot></nozzle></li></modExtensions>
+  </ThingDef>
+
+  <ApparelLayerDef>
+    <defName>DN40k_Layer_Burner</defName>
+    <label>dreadnought underarm</label>
+    <drawOrder>270</drawOrder>
+  </ApparelLayerDef>
+
+  <!-- The small flamer was taken out in v0.38.0. This stays so that older saves load without errors: any that are left vanish on loading.
+       It can not be made, bought or found. -->
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Flamethrower</defName>
+    <!-- it costs nothing, so there is nothing to get back -->
+    <smeltable>false</smeltable>
+    <label>flamer (removed)</label>
+    <description>No longer part of the mod. It vanishes the next time the game is loaded.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/HeavyFlamer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <tradeability>None</tradeability>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <Mass>12</Mass>
+      <MaxHitPoints>200</MaxHitPoints>
+      <MarketValue>1</MarketValue>
+    </statBases>
+    <apparel>
+      <bodyPartGroups><li>Torso</li></bodyPartGroups>
+      <layers><li>DN40k_Layer_Burner</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+    </apparel>
+    <comps>
+      <li><compClass>Dreadnoughts40k.CompRetired</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DN40k_Proj_RocketSalvo</defName>
+    <label>cyclone missile</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(0,0,0,0)</color>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>25</damageAmountBase>
+      <explosionRadius>1.9</explosionRadius>
+      <speed>42</speed>
+      <doExplosionVFX>false</doExplosionVFX>
+    </projectile>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Rocket"><part>Rack</part><size>1.15</size><smoke>0.95</smoke><spacing>0.5</spacing><smokeTicks>62</smokeTicks><blast>1.9</blast></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>DN40k_WalkerFlyer</defName>
+    <label>leaping dreadnought</label>
+    <thingClass>Dreadnoughts40k.WalkerFlyer</thingClass>
+    <pawnFlyer>
+      <flightDurationMin>0.8</flightDurationMin>
+      <flightSpeed>14</flightSpeed>
+      <heightFactor>3</heightFactor>
+    </pawnFlyer>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Dreadnoughts 40k</name>
+  <author>Blitz</author>
+  <packageId>Blitz.Dreadnoughts40k</packageId>
+  <modVersion>0.41.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Death is a waste of a good soldier.
+
+Take the dying, seal them in iron and make them walk. The interred feel no pain, need little food and never sleep again. They do not come back out.
+
+- The "Dreadnoughts" research tab starts with "the craft of interment" (needs Marine armor and Advanced fabrication). It unlocks the interment forge, the mourner's armory, the living sarcophagus and the gibbet walker. Everything else has its own research.
+- Benches: the interment forge makes walkers, plating and sarcophagi. The mourner's armory makes weapons, shields and attachments. The widowlight crucible makes reactors.
+- The dreadnought repair dock mends everything a dreadnought wears, for power and steel. It also heals the pilot's wounds, and doctors treat them there as in a hospital bed. Damaged and wounded dreadnoughts go there by themselves, and doctors carry in the ones that have fallen.
+- Walkers: gibbet (balanced), palewidow (fast, lighter armor), cairnback (slow, heaviest armor). The last two each need a widowlight reactor. When the pilot dies, the walker is destroyed too. The gear on it can be salvaged.
+- Plating: kilnbone, gravelock.
+- Shields: mourning veil, black pall. The wearer can still shoot.
+- Arm weapons: assault cannon, heavy flamer, twin lascannon, multi-melta, plasma cannon, lightning claw, power axe.
+- Attachments, one of each at a time: ascension furnace (jump pack), sepulcher door (solid shield), cyclone missile launcher. The jump pack and missile launcher have their own buttons while drafted and recharge by themselves. A jump pack landing crushes everything in 3 by 3 tiles, friend or foe.
+
+Only pawns entombed in a sarcophagus can use this gear. Dreadnoughts are drawn larger (size in mod settings) and show what they carry: every arm weapon, plating, shield and attachment appears on the walker while it is equipped. With nothing fitted, a walker is bare plate with an empty weapon mount. Melee blows, shields and shots glow blue.
+
+Select a pawn in a walker, or a walker on the ground, and press "Paint walker" to choose main, trim and glow colors and an emblem, or pick one of the ready-made schemes.
+
+Needs Harmony. Unofficial, non-commercial fan mod.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Phonicmas.RimDark.MankindsFinest</li>
+  </loadAfter>
+</ModMetaData>

@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>DN40k_AssaultCannon</defName>
+    <label>assault cannon</label>
+    <description>Four barrels that turn with a long, rising wail. Whole warbands have learned to recognize the sound. Few have heard the end of it.\n\nA dreadnought arm weapon. The other arm ends in an iron fist, for whatever gets close.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/AssaultCannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <techLevel>Spacer</techLevel>
+    <weaponClasses><li>RangedHeavy</li></weaponClasses>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>30</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.3</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>240</Plasteel><ComponentIndustrial>24</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+      <researchPrerequisite>DN40k_WeaponryResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>DN40k_Proj_AssaultCannon</defaultProjectile>
+        <warmupTime>2.0</warmupTime>
+        <range>32.9</range>
+        <burstShotCount>16</burstShotCount>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <soundCast>Shot_Minigun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>iron fist</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>60</power>
+        <armorPenetration>0.7</armorPenetration>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/AssaultCannon</partPath><charge><style>Spin</style><along>63</along><across>0</across><apart>0</apart><size>30</size><fire>true</fire></charge></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DN40k_Proj_AssaultCannon</defName>
+    <label>assault cannon round</label>
+    <thingClass>Dreadnoughts40k.Projectile_WalkerBullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(60,80,140)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>17</damageAmountBase>
+      <armorPenetrationBase>0.6</armorPenetrationBase>
+      <speed>80</speed>
+    </projectile>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_ShotGlow"><halo>1.2</halo><trailWidth>0.75</trailWidth><trailLength>2</trailLength></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>DN40k_HeavyFlamer</defName>
+    <label>heavy flamer</label>
+    <description>A burial furnace with the back wall cut out. It floods trenches with burning fuel, and leaves nothing that needs a grave.\n\nA dreadnought arm weapon. The other arm ends in an iron fist, for whatever gets close.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/HeavyFlamer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <techLevel>Spacer</techLevel>
+    <weaponClasses><li>RangedHeavy</li></weaponClasses>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>30</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.3</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>160</Plasteel><Chemfuel>120</Chemfuel><ComponentIndustrial>16</ComponentIndustrial></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+      <researchPrerequisite>DN40k_FlamerResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>DN40k_Proj_HeavyFlamer</defaultProjectile>
+        <warmupTime>1.6</warmupTime>
+        <range>14.9</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Shot_IncendiaryLauncher</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <forcedMissRadius>1.1</forcedMissRadius>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>iron fist</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>60</power>
+        <armorPenetration>0.7</armorPenetration>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/HeavyFlamer</partPath><nozzle><south>(21.2,58.3)</south><east>(62.0,0.0)</east><north>(-21.2,58.3)</north><pilot>11</pilot></nozzle><charge><style>Flame</style><along>64</along><across>0</across><apart>0</apart><size>40</size><fire>true</fire></charge></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DN40k_Proj_HeavyFlamer</defName>
+    <label>promethium fire</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <color>(0,0,0,0)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Flame</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <explosionRadius>1.4</explosionRadius>
+      <speed>35</speed>
+      <preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.5</preExplosionSpawnChance>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+    </projectile>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_FlameJet"><part>Weapon</part><width>2.1</width><spacing>0.4</spacing><burnTicks>46</burnTicks><rootTicks>17</rootTicks><flash>12</flash></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>DN40k_TwinLascannon</defName>
+    <label>twin lascannon</label>
+    <description>Two lances of cold blue light, fired as a pair. They are slow to wake, but armor means nothing to them, and the dead often stay standing for a moment.\n\nA dreadnought arm weapon. The other arm ends in an iron fist, for whatever gets close.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/TwinLascannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <techLevel>Spacer</techLevel>
+    <weaponClasses><li>RangedHeavy</li></weaponClasses>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>30</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.3</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>280</Plasteel><ComponentSpacer>10</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+      <researchPrerequisite>DN40k_LascannonResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>DN40k_Proj_TwinLascannon</defaultProjectile>
+        <warmupTime>2.6</warmupTime>
+        <range>40.9</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>iron fist</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>60</power>
+        <armorPenetration>0.7</armorPenetration>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/TwinLascannon</partPath><charge><style>Ball</style><along>67</along><across>0</across><apart>12</apart><size>31</size><fire>false</fire></charge></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DN40k_Proj_TwinLascannon</defName>
+    <label>lascannon beam</label>
+    <thingClass>Dreadnoughts40k.Projectile_WalkerBullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(60,80,140)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>56</damageAmountBase>
+      <armorPenetrationBase>1.3</armorPenetrationBase>
+      <speed>120</speed>
+    </projectile>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_ShotGlow"><halo>1.7</halo><trailWidth>1.15</trailWidth><trailLength>5</trailLength></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>DN40k_MultiMelta</defName>
+    <label>multi-melta</label>
+    <description>Iron jaws around a white-hot throat. It must get close enough to hear the screaming, and then there is no more screaming. Steel and bone run out in the same puddle.\n\nA dreadnought arm weapon. The other arm ends in an iron fist, for whatever gets close.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/MultiMelta</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <techLevel>Spacer</techLevel>
+    <weaponClasses><li>RangedHeavy</li></weaponClasses>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>30</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.3</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>280</Plasteel><Uranium>50</Uranium><ComponentSpacer>8</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+      <researchPrerequisite>DN40k_MeltaResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>DN40k_Proj_MultiMelta</defaultProjectile>
+        <warmupTime>2.2</warmupTime>
+        <range>14.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>iron fist</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>60</power>
+        <armorPenetration>0.7</armorPenetration>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/MultiMelta</partPath><charge><style>Ball</style><along>50</along><across>0</across><apart>0</apart><size>46</size><fire>true</fire></charge></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DN40k_Proj_MultiMelta</defName>
+    <label>melta blast</label>
+    <thingClass>Dreadnoughts40k.Projectile_WalkerBullet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(60,80,140)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>65</damageAmountBase>
+      <armorPenetrationBase>1.8</armorPenetrationBase>
+      <speed>90</speed>
+    </projectile>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_ShotGlow"><halo>2.2</halo><trailWidth>1.5</trailWidth><trailLength>3.2</trailLength></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>DN40k_PlasmaCannon</defName>
+    <label>plasma cannon</label>
+    <description>It throws a dying cinder that bursts where it lands. The shadows it burns into the walls do not wash off.\n\nA dreadnought arm weapon. The other arm ends in an iron fist, for whatever gets close.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/PlasmaCannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <techLevel>Spacer</techLevel>
+    <weaponClasses><li>RangedHeavy</li></weaponClasses>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <Mass>30</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>2.0</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.3</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>320</Plasteel><Uranium>60</Uranium><ComponentSpacer>10</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+      <researchPrerequisite>DN40k_PlasmaResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>DN40k_Proj_PlasmaCannon</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <range>30.9</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <forcedMissRadius>1.1</forcedMissRadius>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>iron fist</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>60</power>
+        <armorPenetration>0.7</armorPenetration>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/PlasmaCannon</partPath><charge><style>Ball</style><along>66</along><across>0</across><apart>0</apart><size>60</size><fire>false</fire></charge></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>DN40k_Proj_PlasmaCannon</defName>
+    <label>plasma bolt</label>
+    <thingClass>Dreadnoughts40k.Projectile_WalkerShell</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(60,80,140)</color>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <explosionRadius>1.9</explosionRadius>
+      <speed>55</speed>
+      <damageAmountBase>40</damageAmountBase>
+    </projectile>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_ShotGlow"><halo>3</halo><trailWidth>2</trailWidth><trailLength>2.6</trailLength></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt_Quality">
+    <defName>DN40k_CloseCombatWeapon</defName>
+    <label>lightning claw</label>
+    <description>A claw of pistons and hooked iron, built to open tanks. It is just as patient with people.\n\nIts Crush ability takes anyone up to the size of a grown person and crushes them to death, whatever armor they wear. It then needs a while before it can be used again.\n\nA dreadnought arm weapon.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/CloseCombatWeapon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <techLevel>Spacer</techLevel>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+      <Mass>25</Mass>
+    </statBases>
+    <costList><Plasteel>240</Plasteel><ComponentSpacer>6</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <researchPrerequisite>DN40k_WeaponryResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>lightning claw</label>
+        <capacities><li>Blunt</li></capacities>
+        <power>105</power>
+        <armorPenetration>1.1</armorPenetration>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+      <li>
+        <label>crushing grip</label>
+        <chanceFactor>0</chanceFactor>
+        <capacities><li>Blunt</li></capacities>
+        <power>75</power>
+        <armorPenetration>0.9</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/CloseCombatWeapon</partPath><strikeGlowPath>Things/Pawn/DN40k/Strike/CloseCombatWeapon</strikeGlowPath><blow>Punch</blow><crush><cooldown>60</cooldown><largest>1</largest></crush></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
+    <defName>DN40k_Axe</defName>
+    <label>power axe</label>
+    <description>An axe with two great blades, back to back, and an iron fist bolted on to hold it. Every nail scratched along the edge is a machine it has opened. When it swings, lightning crawls over the steel.\n\nA dreadnought arm weapon.</description>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Axe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <techLevel>Spacer</techLevel>
+    <weaponTags><li>DN40kDreadnought</li></weaponTags>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+      <Mass>25</Mass>
+    </statBases>
+    <costList><Plasteel>280</Plasteel><Steel>120</Steel><ComponentSpacer>6</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <researchPrerequisite>DN40k_AxeResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <tools>
+      <li>
+        <label>great blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>135</power>
+        <armorPenetration>1.1</armorPenetration>
+        <cooldownTime>3.2</cooldownTime>
+      </li>
+      <li>
+        <label>second blade</label>
+        <capacities><li>Cut</li></capacities>
+        <power>105</power>
+        <armorPenetration>1.1</armorPenetration>
+        <cooldownTime>2.8</cooldownTime>
+      </li>
+    </tools>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Weapon</part><partPath>Things/Pawn/DN40k/Arms/Axe</partPath><strikeGlowPath>Things/Pawn/DN40k/Strike/Axe</strikeGlowPath><blow>Swing</blow></li></modExtensions>
+  </ThingDef>
+
+</Defs>

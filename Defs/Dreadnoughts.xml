@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>DN40k_ResearchTab</defName>
+    <label>Dreadnoughts</label>
+  </ResearchTabDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_DreadnoughtResearch</defName>
+    <label>the craft of interment</label>
+    <description>How to keep a ruined body alive after it has begged to stop, and how to teach a machine to walk with it.\n\nUnlocks the interment forge, the mourner's armory, the living sarcophagus and the gibbet walker.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>PoweredArmor</li><li>AdvancedFabrication</li></prerequisites>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>2.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_AtomanticResearch</defName>
+    <label>widowlight reactors</label>
+    <description>A sickly green fire found burning in a wreck whose crew had been dead for centuries. It has never needed fuel. Nobody has slept well near it.\n\nUnlocks the widowlight crucible and the reactors made in it.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_DreadnoughtResearch</li></prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_ContemptorResearch</defName>
+    <label>palewidow frames</label>
+    <description>A thin black frame built to be worn by something that no longer minds the light.\n\nUnlocks the palewidow walker.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_AtomanticResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_RedemptorResearch</defName>
+    <label>cairnback frames</label>
+    <description>Frames so heavy that they crush the life out of their own pilots, a little more each year. The dead are always replaceable. The frames are not.\n\nUnlocks the cairnback walker.</description>
+    <baseCost>8000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_AtomanticResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_CeramiteResearch</defName>
+    <label>kilnbone firing</label>
+    <description>Plates fired from clay, slag and the ash of the fallen. The ash is what makes them hold against flame.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_DreadnoughtResearch</li></prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>2.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_AdamantiumResearch</defName>
+    <label>gravelock plating</label>
+    <description>Black slabs forged to be shut once. There is a keyhole. There was never a key.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_CeramiteResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>2.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_DeflectorResearch</defName>
+    <label>mourning veils</label>
+    <description>A lantern of widowlight that turns shots aside. Those who carry it hear weeping when it is struck.</description>
+    <baseCost>4000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_AtomanticResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_ShieldingResearch</defName>
+    <label>black palls</label>
+    <description>Coffin-sized engines that smother the air around a walker until bullets die in it.</description>
+    <baseCost>7000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_DeflectorResearch</li></prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>1.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_WeaponryResearch</defName>
+    <label>instruments of the interred</label>
+    <description>The first arms built for hands that no longer exist: the assault cannon and the lightning claw.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_DreadnoughtResearch</li></prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>4.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_FlamerResearch</defName>
+    <label>heavy flamers</label>
+    <description>Burial furnaces, torn from their chimneys and pointed at the living.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_WeaponryResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>3.40</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_LascannonResearch</defName>
+    <label>twin lascannons</label>
+    <description>Paired lances of cold light. The wound is small, clean and goes all the way through.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_WeaponryResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_MeltaResearch</defName>
+    <label>multi-meltas</label>
+    <description>Heat enough to pour a bunker out through its own door, with whoever was inside.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_WeaponryResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>5.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_PlasmaResearch</defName>
+    <label>plasma cannons</label>
+    <description>A cinder of widowlight, choked down until it is ready to burst, and then thrown.</description>
+    <baseCost>8000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_LascannonResearch</li><li>DN40k_AtomanticResearch</li></prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>4.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_AxeResearch</defName>
+    <label>power axes</label>
+    <description>An edge as wide as a doorway, with widowlight run through the steel so that it does not stop at bone.</description>
+    <baseCost>3500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_WeaponryResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>5.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_RocketSalvoResearch</defName>
+    <label>cyclone missile launchers</label>
+    <description>Six missiles to a rack, each with its own voice. They are only ever heard together.</description>
+    <baseCost>5000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_WeaponryResearch</li></prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>6.60</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_TombShieldResearch</defName>
+    <label>sepulcher doors</label>
+    <description>The lids of the best tombs were made to keep things in. They work as well the other way round.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_CeramiteResearch</li></prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>2.50</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DN40k_JumpPackResearch</defName>
+    <label>ascension furnaces</label>
+    <description>Several tons of iron were never meant to leave the ground. With enough fire under them they do, for a moment.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_AtomanticResearch</li><li>DN40k_WeaponryResearch</li></prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.80</researchViewY>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>DN40k_DreadnoughtForge</defName>
+    <label>interment forge</label>
+    <description>A stained iron slab with a cradle for a coffin, crane arms that do the cutting, and drains along the floor. Frames, plating and sarcophagi are made here, along with the part that used to be a person.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <minifiedDef />
+    <thingCategories Inherit="false" />
+    <size>(3,3)</size>
+    <costList><Steel>600</Steel><Plasteel>200</Plasteel><ComponentIndustrial>20</ComponentIndustrial><ComponentSpacer>8</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>400</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <graphicData>
+      <texPath>Things/Building/DN40k/DreadForge</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.4,3.4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <inspectorTabs><li>ITab_Bills</li></inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <workTableRoomRole>Workshop</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+    </building>
+    <fillPercent>0.5</fillPercent>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2540</uiOrder>
+    <surfaceType>Item</surfaceType>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <placeWorkers><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>DN40k_DreadnoughtResearch</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>DN40k_ArmoryBench</defName>
+    <label>mourner's armory</label>
+    <description>A slab with clamps wide enough for a gun that no living hand could lift. The missiles are kept where the light does not fall on them. The grindstone never quite stops.
+
+Makes everything a dreadnought fights with: arm weapons, energy shields and attachments.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <minifiedDef />
+    <thingCategories Inherit="false" />
+    <size>(3,3)</size>
+    <costList><Steel>500</Steel><Plasteel>150</Plasteel><ComponentIndustrial>20</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>350</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <graphicData>
+      <texPath>Things/Building/DN40k/ArmoryBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.4,3.4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <inspectorTabs><li>ITab_Bills</li></inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <workTableRoomRole>Workshop</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+    </building>
+    <fillPercent>0.5</fillPercent>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2541</uiOrder>
+    <surfaceType>Item</surfaceType>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <placeWorkers><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>DN40k_DreadnoughtResearch</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>DN40k_ReactorBench</defName>
+    <label>widowlight crucible</label>
+    <description>A pit where a widowlight is coaxed out, held still by eight clamps and caged before it can look at anyone. The four skulls belonged to the first crew that tried it without them.
+
+Makes widowlight reactors, the hearts of the greater walkers.</description>
+    <thingClass>Building_WorkTable</thingClass>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <minifiedDef />
+    <thingCategories Inherit="false" />
+    <size>(3,3)</size>
+    <costList><Steel>400</Steel><Plasteel>250</Plasteel><Uranium>60</Uranium><ComponentIndustrial>12</ComponentIndustrial><ComponentSpacer>10</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>900</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <graphicData>
+      <texPath>Things/Building/DN40k/ReactorBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.4,3.4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.20</staticSunShadowHeight>
+    <inspectorTabs><li>ITab_Bills</li></inspectorTabs>
+    <building>
+      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+      <workTableRoomRole>Workshop</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+    </building>
+    <fillPercent>0.5</fillPercent>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <hasInteractionCell>true</hasInteractionCell>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2542</uiOrder>
+    <surfaceType>Item</surfaceType>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <placeWorkers><li>PlaceWorker_PreventInteractionSpotOverlap</li></placeWorkers>
+    <researchPrerequisites><li>DN40k_AtomanticResearch</li></researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>DN40k_Reactor</defName>
+    <label>widowlight reactor</label>
+    <description>A sickly green fire in an iron cage. It gives off no heat, needs no fuel, and does not go out. People who carry it say that it is heavier on the way home.\n\nThe palewidow and the cairnback are each built around one.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Reactor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <tradeability>Sellable</tradeability>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Mass>30</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList><Plasteel>150</Plasteel><Uranium>100</Uranium><ComponentSpacer>10</ComponentSpacer></costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <researchPrerequisite>DN40k_AtomanticResearch</researchPrerequisite>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ReactorBench</li></recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- without this nobody would ever work at the benches -->
+  <WorkGiverDef>
+    <defName>DN40k_DoBillsDreadnoughts</defName>
+    <label>build dreadnoughts</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Smithing</workType>
+    <priorityInType>60</priorityInType>
+    <fixedBillGiverDefs>
+      <li>DN40k_DreadnoughtForge</li>
+      <li>DN40k_ArmoryBench</li>
+      <li>DN40k_ReactorBench</li>
+    </fixedBillGiverDefs>
+    <verb>work at</verb>
+    <gerund>working at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
+
+  <ThingDef ParentName="BodyPartBase">
+    <defName>DN40k_Sarcophagus</defName>
+    <label>living sarcophagus</label>
+    <description>An iron coffin that will not let its occupant die. Tubes feed them, needles silence their pain, and they never sleep again. They stay awake in the dark until a walker is brought for them.\n\nOnce the lid is bolted, it does not open.</description>
+    <descriptionHyperlinks><RecipeDef>DN40k_InstallSarcophagus</RecipeDef></descriptionHyperlinks>
+    <techLevel>Spacer</techLevel>
+    <thingCategories><li>BodyPartsBionic</li></thingCategories>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Sarcophagus</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+      <Mass>25</Mass>
+      <MarketValue>5000</MarketValue>
+    </statBases>
+    <costList><Plasteel>160</Plasteel><ComponentSpacer>8</ComponentSpacer><MedicineUltratech>4</MedicineUltratech></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedHealthItemBionic</unfinishedThingDef>
+      <researchPrerequisite>DN40k_DreadnoughtResearch</researchPrerequisite>
+      <skillRequirements><Crafting>8</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_DreadnoughtForge</li></recipeUsers>
+    </recipeMaker>
+  </ThingDef>
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>DN40k_Entombed</defName>
+    <label>entombed alive</label>
+    <labelNoun>a living sarcophagus</labelNoun>
+    <description>Sealed in a living sarcophagus until the end. The machine blocks all pain, halves hunger and has taken away sleep. What is left inside can still think. It cannot be removed.</description>
+    <descriptionHyperlinks><ThingDef>DN40k_Sarcophagus</ThingDef></descriptionHyperlinks>
+    <stages>
+      <li>
+        <painFactor>0</painFactor>
+        <hungerRateFactor>0.5</hungerRateFactor>
+        <disablesNeeds><li>Rest</li></disablesNeeds>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>DN40k_InstallSarcophagus</defName>
+    <label>entomb alive</label>
+    <description>Cut away what is not needed and seal the patient in a living sarcophagus. They will never feel pain, never sleep and never come out. This is permanent.</description>
+    <descriptionHyperlinks>
+      <ThingDef>DN40k_Sarcophagus</ThingDef>
+      <HediffDef>DN40k_Entombed</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Entombing TargetA alive.</jobString>
+    <workAmount>6000</workAmount>
+    <developmentalStageFilter>Adult</developmentalStageFilter>
+    <skillRequirements><Medicine>8</Medicine></skillRequirements>
+    <ingredients>
+      <li><filter><thingDefs><li>DN40k_Sarcophagus</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>DN40k_Sarcophagus</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Torso</li></appliedOnFixedBodyParts>
+    <addsHediff>DN40k_Entombed</addsHediff>
+  </RecipeDef>
+
+</Defs>

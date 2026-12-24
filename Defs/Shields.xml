@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Shield_Deflector</defName>
+    <label>mourning veil</label>
+    <description>Two swept emitter blades that rise from the walker's back and wrap it in thin blue light. Bullets slide off it like rain off a coffin lid.\n\nStops incoming projectiles but lets the wearer fire out. Does nothing against melee or heat. EMP breaks it instantly.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Shield_Deflector</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <statBases>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>8</Mass>
+      <Flammability>0</Flammability>
+      <EnergyShieldEnergyMax>1.6</EnergyShieldEnergyMax>
+      <EnergyShieldRechargeRate>0.02</EnergyShieldRechargeRate>
+      <EquipDelay>4</EquipDelay>
+    </statBases>
+    <costList><Plasteel>80</Plasteel><ComponentSpacer>6</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedBelt</unfinishedThingDef>
+      <researchPrerequisite>DN40k_DeflectorResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_Shield">
+        <compClass>Dreadnoughts40k.CompBlueShield</compClass>
+        <startingTicksToReset>3200</startingTicksToReset>
+        <minDrawSize>3.2</minDrawSize>
+        <maxDrawSize>3.6</maxDrawSize>
+        <energyLossPerDamage>0.02</energyLossPerDamage>
+        <energyOnReset>0.8</energyOnReset>
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+      </li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Shield</part><partPath>Things/Pawn/DN40k/Shields/Deflector</partPath></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Shield_Shielding</defName>
+    <label>black pall</label>
+    <description>A broken ring of field plates, bolted to the back around a blue, unblinking core. The air near it turns thick and lightless, and shots fall dead before they land. So do birds.\n\nStops incoming projectiles but lets the wearer fire out. Does nothing against melee or heat. EMP breaks it instantly.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Shield_Shielding</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <thingCategories><li>ApparelUtility</li></thingCategories>
+    <statBases>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>8</Mass>
+      <Flammability>0</Flammability>
+      <EnergyShieldEnergyMax>3.0</EnergyShieldEnergyMax>
+      <EnergyShieldRechargeRate>0.03</EnergyShieldRechargeRate>
+      <EquipDelay>4</EquipDelay>
+    </statBases>
+    <costList><Plasteel>120</Plasteel><ComponentSpacer>10</ComponentSpacer><Uranium>40</Uranium></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedBelt</unfinishedThingDef>
+      <researchPrerequisite>DN40k_ShieldingResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_ArmoryBench</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Waist</li></bodyPartGroups>
+      <layers><li>Belt</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_Shield">
+        <compClass>Dreadnoughts40k.CompBlueShield</compClass>
+        <startingTicksToReset>3200</startingTicksToReset>
+        <minDrawSize>3.2</minDrawSize>
+        <maxDrawSize>3.6</maxDrawSize>
+        <energyLossPerDamage>0.02</energyLossPerDamage>
+        <energyOnReset>1.5</energyOnReset>
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+      </li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Shield</part><partPath>Things/Pawn/DN40k/Shields/Shielding</partPath></li></modExtensions>
+  </ThingDef>
+
+</Defs>

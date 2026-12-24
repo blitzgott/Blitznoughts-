@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Plating_Ceramite</defName>
+    <label>kilnbone plating</label>
+    <description>Pale plates fired from the ashes of the dead. They drink in heat, and the cracks glow for hours after the burning stops.\n\nWorn under a dreadnought's frame.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Plating_Ceramite</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>1500</MaxHitPoints>
+      <Mass>40</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>1.2</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.4</ArmorRating_Heat>
+      <EquipDelay>30</EquipDelay>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.2</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>240</Plasteel><ComponentIndustrial>8</ComponentIndustrial></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>DN40k_CeramiteResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_DreadnoughtForge</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li><li>Legs</li></bodyPartGroups>
+      <layers><li>Middle</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Toughened"><oldHitPoints>500</oldHitPoints></li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Plating</part><partPath>Things/Pawn/DN40k/Plating/Ceramite</partPath></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Plating_Adamantium</defName>
+    <label>gravelock plating</label>
+    <description>Black slabs chained and locked over every joint. Nothing gets in. Nothing was ever meant to get out. The weight slows the wearer badly.\n\nWorn under a dreadnought's frame.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Plating_Adamantium</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <MaxHitPoints>1500</MaxHitPoints>
+      <Mass>40</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>1.6</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.1</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.0</ArmorRating_Heat>
+      <EquipDelay>30</EquipDelay>
+    </statBases>
+    <equippedStatOffsets><MoveSpeed>-0.4</MoveSpeed></equippedStatOffsets>
+    <costList><Plasteel>360</Plasteel><Uranium>60</Uranium><ComponentSpacer>4</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>DN40k_AdamantiumResearch</researchPrerequisite>
+      <skillRequirements><Crafting>9</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_DreadnoughtForge</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li><li>Legs</li></bodyPartGroups>
+      <layers><li>Middle</li></layers>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Toughened"><oldHitPoints>500</oldHitPoints></li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><part>Plating</part><partPath>Things/Pawn/DN40k/Plating/Adamantium</partPath></li></modExtensions>
+  </ThingDef>
+
+</Defs>

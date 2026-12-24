@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Chassis_Castraferrum</defName>
+    <label>gibbet walker</label>
+    <description>The oldest frame, and the cruelest to look at: an execution cage bolted into the chest of an iron giant. The occupant is left visible behind the bars so that others will know the price of falling in battle. A torn banner lists the rest. It is heavy, it leaks soot, and it does not stop.\n\nNeither quick nor slow, with solid armor: the middle ground between the other two walkers. The walking frame of a dreadnought. Bolt it onto a warrior already sealed in a living sarcophagus, then add plating, a shield and an arm weapon. Nobody else can move it. If the pilot dies, the walker is destroyed with them.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Chassis_Castraferrum</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(122,114,106)</color>
+      <colorTwo>(140,84,52)</colorTwo>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <MaxHitPoints>2500</MaxHitPoints>
+      <Mass>60</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.9</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.75</ArmorRating_Heat>
+      <Insulation_Cold>60</Insulation_Cold>
+      <Insulation_Heat>30</Insulation_Heat>
+      <EquipDelay>40</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <IncomingDamageFactor>-0.45</IncomingDamageFactor>
+      <MoveSpeed>-0.8</MoveSpeed>
+      <CarryingCapacity>60</CarryingCapacity>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </equippedStatOffsets>
+    <costList><Plasteel>300</Plasteel><Steel>300</Steel><ComponentIndustrial>20</ComponentIndustrial><ComponentSpacer>6</ComponentSpacer></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>DN40k_DreadnoughtResearch</researchPrerequisite>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_DreadnoughtForge</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li><li>Legs</li><li>FullHead</li></bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/DN40k/Chassis/Castraferrum/Castraferrum</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Walker emblem</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerEmblem</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerEmblem</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>28</baseLayer>
+          <drawData><dataNorth><layer>89</layer></dataNorth><dataEast><layer>30.2</layer></dataEast><dataWest><layer>30.2</layer></dataWest></drawData>
+        </li>
+        <li>
+          <debugLabel>Walker glow</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerGlow</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerGlow</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>29</baseLayer>
+          <drawData><dataNorth><layer>90</layer></dataNorth></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker shield generator</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Shield</part>
+          <baseLayer>18</baseLayer>
+          <drawData><dataNorth><layer>93</layer></dataNorth><dataEast><layer>27.5</layer></dataEast><dataWest><layer>27.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker jump pack</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>JumpPack</part>
+          <baseLayer>19</baseLayer>
+          <drawData><dataNorth><layer>92.5</layer></dataNorth><dataEast><layer>27</layer></dataEast><dataWest><layer>27</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <baseLayer>30</baseLayer>
+          <drawData><dataNorth><layer>91</layer></dataNorth><dataEast><layer>30</layer></dataEast><dataWest><layer>30</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker solid shield</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Guard</part>
+          <baseLayer>31.6</baseLayer>
+          <drawData><dataNorth><layer>87</layer></dataNorth><dataEast><layer>29.5</layer></dataEast><dataWest><layer>29.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker underarm weapon</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Burner</part>
+          <baseLayer>30.3</baseLayer>
+          <drawData><dataNorth><layer>91.3</layer></dataNorth><dataEast><layer>30.3</layer></dataEast><dataWest><layer>30.3</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker strike glow</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerStrike</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerStrike</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <baseLayer>30.5</baseLayer>
+          <drawData><dataNorth><layer>91.5</layer></dataNorth><dataEast><layer>30.5</layer></dataEast><dataWest><layer>30.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker weapon cuff</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerCuff</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerCuff</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Weapon</part>
+          <baseLayer>30.9</baseLayer>
+          <drawData><dataNorth><layer>91.9</layer></dataNorth><dataEast><layer>30.9</layer></dataEast><dataWest><layer>30.9</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker weapon</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Weapon</part>
+          <baseLayer>31</baseLayer>
+          <drawData><dataNorth><layer>92</layer></dataNorth><dataEast><layer>31</layer></dataEast><dataWest><layer>31</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker shoulder rack</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Rack</part>
+          <baseLayer>32</baseLayer>
+          <drawData><dataNorth><layer>93.5</layer></dataNorth><dataEast><layer>32</layer></dataEast><dataWest><layer>32</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker cape</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Back</piece>
+          <order>0.08</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker far leg</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Far</piece>
+          <order>0.2</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker far leg plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Far</piece>
+          <order>0.32</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker near leg</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Near</piece>
+          <order>0.44</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker near leg plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Near</piece>
+          <order>0.56</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker gun arm</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Gun</piece>
+          <order>0.64</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker gun arm plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Gun</piece>
+          <order>0.72</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker hand arm</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Hand</piece>
+          <order>0.8</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker hand arm plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Hand</piece>
+          <order>0.92</order>
+        </li>
+      </renderNodeProperties>
+      <layers><li>Shell</li></layers>
+      <renderSkipFlags><li>Head</li><li>Hair</li><li>Beard</li><li>Eyes</li></renderSkipFlags>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <soundWear>Wear_PowerArmor</soundWear>
+      <soundRemove>Remove_PowerArmor</soundRemove>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Toughened"><oldHitPoints>600</oldHitPoints><lastHitPoints>1500</lastHitPoints></li>
+      <li Class="Dreadnoughts40k.CompProperties_WalkerPaint">
+        <defaultScheme>DN40k_Paint_Default_Gibbet</defaultScheme>
+        <glowPath>Things/Pawn/DN40k/Glow/Castraferrum</glowPath>
+        <emblemSouth>(206,79,27)</emblemSouth>
+        <emblemEast>(124,88,27)</emblemEast>
+        <emblemNorth>(50,79,27)</emblemNorth>
+        <mounts>
+          <platingName>Castraferrum</platingName>
+          <fistGlowPath>Things/Pawn/DN40k/Strike/Castraferrum</fistGlowPath>
+          <hips>(98,151,166)</hips>
+          <sideShoulders>(120,150,104)</sideShoulders>
+          <frontShoulders>(82,104)</frontShoulders>
+          <tuck>20</tuck>
+          <spots>
+            <li><part>Weapon</part><south>(40,178,246)</south><east>(162,146,246)</east><north>(216,178,246)</north></li>
+            <li><part>Shield</part><south>(128,96,256)</south><east>(68,98,256)</east><north>(128,96,256)</north></li>
+            <li><part>JumpPack</part><south>(128,104,256)</south><east>(58,106,256)</east><north>(128,104,256)</north></li>
+            <li><part>Guard</part><south>(275,117,256)</south><east>(212,120,256)</east><north>(9,117,256)</north></li>
+            <li><part>Rack</part><south>(48,40,246)</south><east>(118,42,246)</east><north>(208,40,246)</north></li>
+            <li><part>Burner</part><south>(68,172,251)</south><east>(148,178,251)</east><north>(188,172,251)</north></li>
+          </spots>
+        </mounts>
+      </li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><isChassis>true</isChassis></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Chassis_Contemptor</defName>
+    <label>palewidow walker</label>
+    <description>A tall, starved thing in pale riveted plate, a thin black slit in its chest for eyes and a crown of nails where a head should be, driven by widowlight. It trails a mourning cape. It moves far too quietly for its size. Crews swear that it wanders the walls at night with nobody's orders.\n\nThe fast walker: it outpaces a healthy person, but has the thinnest armor of the three. The walking frame of a dreadnought. Bolt it onto a warrior already sealed in a living sarcophagus, then add plating, a shield and an arm weapon. Nobody else can move it. If the pilot dies, the walker is destroyed with them.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Chassis_Contemptor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(104,138,120)</color>
+      <colorTwo>(176,132,104)</colorTwo>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <MaxHitPoints>2000</MaxHitPoints>
+      <Mass>60</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.7</ArmorRating_Heat>
+      <Insulation_Cold>60</Insulation_Cold>
+      <Insulation_Heat>30</Insulation_Heat>
+      <EquipDelay>40</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <IncomingDamageFactor>-0.4</IncomingDamageFactor>
+      <MoveSpeed>0.4</MoveSpeed>
+      <CarryingCapacity>80</CarryingCapacity>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </equippedStatOffsets>
+    <costList><Plasteel>400</Plasteel><ComponentSpacer>12</ComponentSpacer><Uranium>80</Uranium><DN40k_Reactor>1</DN40k_Reactor></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>DN40k_ContemptorResearch</researchPrerequisite>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_DreadnoughtForge</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li><li>Legs</li><li>FullHead</li></bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/DN40k/Chassis/Contemptor/Contemptor</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Walker emblem</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerEmblem</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerEmblem</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>28</baseLayer>
+          <drawData><dataNorth><layer>89</layer></dataNorth><dataEast><layer>30.2</layer></dataEast><dataWest><layer>30.2</layer></dataWest></drawData>
+        </li>
+        <li>
+          <debugLabel>Walker glow</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerGlow</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerGlow</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>29</baseLayer>
+          <drawData><dataNorth><layer>90</layer></dataNorth></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker shield generator</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Shield</part>
+          <baseLayer>18</baseLayer>
+          <drawData><dataNorth><layer>93</layer></dataNorth><dataEast><layer>27.5</layer></dataEast><dataWest><layer>27.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker jump pack</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>JumpPack</part>
+          <baseLayer>19</baseLayer>
+          <drawData><dataNorth><layer>92.5</layer></dataNorth><dataEast><layer>27</layer></dataEast><dataWest><layer>27</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <baseLayer>30</baseLayer>
+          <drawData><dataNorth><layer>91</layer></dataNorth><dataEast><layer>30</layer></dataEast><dataWest><layer>30</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker solid shield</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Guard</part>
+          <baseLayer>31.6</baseLayer>
+          <drawData><dataNorth><layer>87</layer></dataNorth><dataEast><layer>29.5</layer></dataEast><dataWest><layer>29.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker underarm weapon</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Burner</part>
+          <baseLayer>30.3</baseLayer>
+          <drawData><dataNorth><layer>91.3</layer></dataNorth><dataEast><layer>30.3</layer></dataEast><dataWest><layer>30.3</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker strike glow</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerStrike</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerStrike</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <baseLayer>30.5</baseLayer>
+          <drawData><dataNorth><layer>91.5</layer></dataNorth><dataEast><layer>30.5</layer></dataEast><dataWest><layer>30.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker weapon cuff</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerCuff</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerCuff</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Weapon</part>
+          <baseLayer>30.9</baseLayer>
+          <drawData><dataNorth><layer>91.9</layer></dataNorth><dataEast><layer>30.9</layer></dataEast><dataWest><layer>30.9</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker weapon</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Weapon</part>
+          <baseLayer>31</baseLayer>
+          <drawData><dataNorth><layer>92</layer></dataNorth><dataEast><layer>31</layer></dataEast><dataWest><layer>31</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker shoulder rack</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Rack</part>
+          <baseLayer>32</baseLayer>
+          <drawData><dataNorth><layer>93.5</layer></dataNorth><dataEast><layer>32</layer></dataEast><dataWest><layer>32</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker cape</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Back</piece>
+          <order>0.08</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker far leg</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Far</piece>
+          <order>0.2</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker far leg plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Far</piece>
+          <order>0.32</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker near leg</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Near</piece>
+          <order>0.44</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker near leg plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Near</piece>
+          <order>0.56</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker gun arm</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Gun</piece>
+          <order>0.64</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker gun arm plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Gun</piece>
+          <order>0.72</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker hand arm</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Hand</piece>
+          <order>0.8</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker hand arm plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Hand</piece>
+          <order>0.92</order>
+        </li>
+      </renderNodeProperties>
+      <layers><li>Shell</li></layers>
+      <renderSkipFlags><li>Head</li><li>Hair</li><li>Beard</li><li>Eyes</li></renderSkipFlags>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <soundWear>Wear_PowerArmor</soundWear>
+      <soundRemove>Remove_PowerArmor</soundRemove>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Toughened"><oldHitPoints>650</oldHitPoints><lastHitPoints>1700</lastHitPoints></li>
+      <li Class="Dreadnoughts40k.CompProperties_WalkerPaint">
+        <defaultScheme>DN40k_Paint_Default_Palewidow</defaultScheme>
+        <glowPath>Things/Pawn/DN40k/Glow/Contemptor</glowPath>
+        <emblemSouth>(207,62,25)</emblemSouth>
+        <emblemEast>(121,71,27)</emblemEast>
+        <emblemNorth>(49,62,25)</emblemNorth>
+        <mounts>
+          <platingName>Contemptor</platingName>
+          <fistGlowPath>Things/Pawn/DN40k/Strike/Contemptor</fistGlowPath>
+          <hips>(98,151,159)</hips>
+          <sideShoulders>(120,150,91)</sideShoulders>
+          <frontShoulders>(81,91)</frontShoulders>
+          <tuck>30</tuck>
+          <spots>
+            <li><part>Weapon</part><south>(42,172,230)</south><east>(162,137,230)</east><north>(214,172,230)</north></li>
+            <li><part>Shield</part><south>(128,82,243)</south><east>(68,84,243)</east><north>(128,82,243)</north></li>
+            <li><part>JumpPack</part><south>(128,91,243)</south><east>(58,93,243)</east><north>(128,91,243)</north></li>
+            <li><part>Guard</part><south>(268,105,243)</south><east>(212,108,243)</east><north>(14,105,243)</north></li>
+            <li><part>Rack</part><south>(53,21,233)</south><east>(118,23,233)</east><north>(203,21,233)</north></li>
+            <li><part>Burner</part><south>(67,165,238)</south><east>(148,172,238)</east><north>(189,165,238)</north></li>
+          </spots>
+        </mounts>
+      </li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><isChassis>true</isChassis></li></modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>DN40k_Chassis_Redemptor</defName>
+    <label>cairnback walker</label>
+    <description>A mountain of riveted iron with no head, a furnace for a heart and fists the size of coffins. Each pilot it has used up is given a gravestone, and it carries them all on its back, with candles lit for the latest. There is always room for one more.\n\nThe heavy walker: by far the thickest armor, and by far the slowest. The walking frame of a dreadnought. Bolt it onto a warrior already sealed in a living sarcophagus, then add plating, a shield and an arm weapon. Nobody else can move it. If the pilot dies, the walker is destroyed with them.</description>
+    <techLevel>Spacer</techLevel>
+    <graphicData>
+      <texPath>Things/Item/DN40k/Chassis_Redemptor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(108,62,56)</color>
+      <colorTwo>(150,134,108)</colorTwo>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <thingCategories><li>ApparelArmor</li></thingCategories>
+    <statBases>
+      <WorkToMake>70000</WorkToMake>
+      <MaxHitPoints>4200</MaxHitPoints>
+      <Mass>60</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>1.5</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.2</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.0</ArmorRating_Heat>
+      <Insulation_Cold>60</Insulation_Cold>
+      <Insulation_Heat>30</Insulation_Heat>
+      <EquipDelay>40</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <IncomingDamageFactor>-0.6</IncomingDamageFactor>
+      <MoveSpeed>-1.9</MoveSpeed>
+      <CarryingCapacity>120</CarryingCapacity>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </equippedStatOffsets>
+    <costList><Plasteel>520</Plasteel><Steel>200</Steel><ComponentSpacer>12</ComponentSpacer><Uranium>40</Uranium><DN40k_Reactor>1</DN40k_Reactor></costList>
+    <recipeMaker Inherit="False">
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <researchPrerequisite>DN40k_RedemptorResearch</researchPrerequisite>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+      <recipeUsers><li>DN40k_DreadnoughtForge</li></recipeUsers>
+    </recipeMaker>
+    <apparel>
+      <bodyPartGroups><li>Torso</li><li>Neck</li><li>Shoulders</li><li>Arms</li><li>Legs</li><li>FullHead</li></bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/DN40k/Chassis/Redemptor/Redemptor</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>Walker emblem</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerEmblem</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerEmblem</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>28</baseLayer>
+          <drawData><dataNorth><layer>89</layer></dataNorth><dataEast><layer>30.2</layer></dataEast><dataWest><layer>30.2</layer></dataWest></drawData>
+        </li>
+        <li>
+          <debugLabel>Walker glow</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerGlow</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerGlow</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <baseLayer>29</baseLayer>
+          <drawData><dataNorth><layer>90</layer></dataNorth></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker shield generator</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Shield</part>
+          <baseLayer>18</baseLayer>
+          <drawData><dataNorth><layer>93</layer></dataNorth><dataEast><layer>27.5</layer></dataEast><dataWest><layer>27.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker jump pack</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>JumpPack</part>
+          <baseLayer>19</baseLayer>
+          <drawData><dataNorth><layer>92.5</layer></dataNorth><dataEast><layer>27</layer></dataEast><dataWest><layer>27</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <baseLayer>30</baseLayer>
+          <drawData><dataNorth><layer>91</layer></dataNorth><dataEast><layer>30</layer></dataEast><dataWest><layer>30</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker solid shield</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Guard</part>
+          <baseLayer>31.6</baseLayer>
+          <drawData><dataNorth><layer>87</layer></dataNorth><dataEast><layer>29.5</layer></dataEast><dataWest><layer>29.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker underarm weapon</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Burner</part>
+          <baseLayer>30.3</baseLayer>
+          <drawData><dataNorth><layer>91.3</layer></dataNorth><dataEast><layer>30.3</layer></dataEast><dataWest><layer>30.3</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker strike glow</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerStrike</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerStrike</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <baseLayer>30.5</baseLayer>
+          <drawData><dataNorth><layer>91.5</layer></dataNorth><dataEast><layer>30.5</layer></dataEast><dataWest><layer>30.5</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker weapon cuff</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerCuff</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerCuff</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Weapon</part>
+          <baseLayer>30.9</baseLayer>
+          <drawData><dataNorth><layer>91.9</layer></dataNorth><dataEast><layer>30.9</layer></dataEast><dataWest><layer>30.9</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker weapon</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Weapon</part>
+          <baseLayer>31</baseLayer>
+          <drawData><dataNorth><layer>92</layer></dataNorth><dataEast><layer>31</layer></dataEast><dataWest><layer>31</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerPart">
+          <debugLabel>Walker shoulder rack</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerPart</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerPart</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Rack</part>
+          <baseLayer>32</baseLayer>
+          <drawData><dataNorth><layer>93.5</layer></dataNorth><dataEast><layer>32</layer></dataEast><dataWest><layer>32</layer></dataWest></drawData>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker cape</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Back</piece>
+          <order>0.08</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker far leg</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Far</piece>
+          <order>0.2</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker far leg plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Far</piece>
+          <order>0.32</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker near leg</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Near</piece>
+          <order>0.44</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker near leg plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Near</piece>
+          <order>0.56</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker gun arm</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Gun</piece>
+          <order>0.64</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker gun arm plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Gun</piece>
+          <order>0.72</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker hand arm</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>None</part>
+          <piece>Hand</piece>
+          <order>0.8</order>
+        </li>
+        <li Class="Dreadnoughts40k.PawnRenderNodeProperties_WalkerLeg">
+          <debugLabel>Walker hand arm plating</debugLabel>
+          <nodeClass>Dreadnoughts40k.PawnRenderNode_WalkerLeg</nodeClass>
+          <workerClass>Dreadnoughts40k.PawnRenderNodeWorker_WalkerLeg</workerClass>
+          <parentTagDef>ApparelBody</parentTagDef>
+          <part>Plating</part>
+          <piece>Hand</piece>
+          <order>0.92</order>
+        </li>
+      </renderNodeProperties>
+      <layers><li>Shell</li></layers>
+      <renderSkipFlags><li>Head</li><li>Hair</li><li>Beard</li><li>Eyes</li></renderSkipFlags>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <soundWear>Wear_PowerArmor</soundWear>
+      <soundRemove>Remove_PowerArmor</soundRemove>
+    </apparel>
+    <comps>
+      <li Class="Dreadnoughts40k.CompProperties_Toughened"><oldHitPoints>800</oldHitPoints><lastHitPoints>2200</lastHitPoints></li>
+      <li Class="Dreadnoughts40k.CompProperties_WalkerPaint">
+        <defaultScheme>DN40k_Paint_Default_Cairnback</defaultScheme>
+        <glowPath>Things/Pawn/DN40k/Glow/Redemptor</glowPath>
+        <emblemSouth>(212,80,32)</emblemSouth>
+        <emblemEast>(123,86,32)</emblemEast>
+        <emblemNorth>(44,80,32)</emblemNorth>
+        <mounts>
+          <platingName>Redemptor</platingName>
+          <fistGlowPath>Things/Pawn/DN40k/Strike/Redemptor</fistGlowPath>
+          <hips>(98,151,166)</hips>
+          <sideShoulders>(120,150,104)</sideShoulders>
+          <frontShoulders>(85,104)</frontShoulders>
+          <tuck>8</tuck>
+          <spots>
+            <li><part>Weapon</part><south>(45,184,271)</south><east>(168,148,271)</east><north>(211,184,271)</north></li>
+            <li><part>Shield</part><south>(128,96,271)</south><east>(60,98,271)</east><north>(128,96,271)</north></li>
+            <li><part>JumpPack</part><south>(128,104,271)</south><east>(50,106,271)</east><north>(128,104,271)</north></li>
+            <li><part>Guard</part><south>(277,119,271)</south><east>(212,120,271)</east><north>(8,119,271)</north></li>
+            <li><part>Rack</part><south>(45,34,261)</south><east>(118,36,261)</east><north>(211,34,261)</north></li>
+            <li><part>Burner</part><south>(66,178,266)</south><east>(148,184,266)</east><north>(190,178,266)</north></li>
+          </spots>
+        </mounts>
+      </li>
+    </comps>
+    <modExtensions><li Class="Dreadnoughts40k.DefModExtension_Dreadnought"><isChassis>true</isChassis></li></modExtensions>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>DN40k_RepairDockResearch</defName>
+    <label>repair docks</label>
+    <description>Two arms, a torch on each, and no need to let anyone out while the work is done.\n\nUnlocks the repair dock, which mends the armor of a dreadnought while it stands inside.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>DN40k_ResearchTab</tab>
+    <prerequisites><li>DN40k_DreadnoughtResearch</li></prerequisites>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>3.25</researchViewY>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DN40k_RepairDock</defName>
+    <label>dreadnought repair dock</label>
+    <description>An iron stall with a welding arm on either side. The walker backs in, the arms close over it, and whoever is inside gets to listen.\n\nMends everything a dreadnought wears, for one steel per 10 hit points, and heals the wounds of the one inside. Doctors can treat and feed them there, as in a hospital bed. Needs power. Damaged and wounded dreadnoughts come here by themselves, and doctors carry in the ones that have fallen.</description>
+    <thingClass>Dreadnoughts40k.Building_RepairDock</thingClass>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>30</pathCost>
+    <rotatable>false</rotatable>
+    <size>(3,3)</size>
+    <graphicData>
+      <texPath>Things/Building/DN40k/RepairDock</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.4,3.4)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0.4</Flammability>
+      <Beauty>-4</Beauty>
+    </statBases>
+    <costList><Steel>400</Steel><Plasteel>80</Plasteel><ComponentIndustrial>16</ComponentIndustrial><ComponentSpacer>2</ComponentSpacer></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>350</basePowerConsumption>
+        <shortCircuitInRain>true</shortCircuitInRain>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Refuelable">
+        <fuelCapacity>300</fuelCapacity>
+        <fuelLabel>Steel</fuelLabel>
+        <fuelGizmoLabel>Steel</fuelGizmoLabel>
+        <fuelFilter><thingDefs><li>Steel</li></thingDefs></fuelFilter>
+        <autoRefuelPercent>0.6</autoRefuelPercent>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <targetFuelLevelConfigurable>true</targetFuelLevelConfigurable>
+        <initialConfigurableTargetFuelLevel>150</initialConfigurableTargetFuelLevel>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <canEjectFuel>true</canEjectFuel>
+      </li>
+    </comps>
+    <constructEffect>ConstructMetal</constructEffect>
+    <fillPercent>0.2</fillPercent>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Production</designationCategory>
+    <uiOrder>2543</uiOrder>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <researchPrerequisites><li>DN40k_RepairDockResearch</li></researchPrerequisites>
+  </ThingDef>
+
+  <JobDef>
+    <defName>DN40k_DockRepair</defName>
+    <driverClass>Dreadnoughts40k.JobDriver_DockRepair</driverClass>
+    <reportString>being repaired at TargetA.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>DN40k_CarryToDock</defName>
+    <driverClass>Dreadnoughts40k.JobDriver_CarryToDock</driverClass>
+    <reportString>carrying TargetA to TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+  <!-- just before "rescue downed allies to bed", which is 60 -->
+  <WorkGiverDef>
+    <defName>DN40k_CarryFallenToDock</defName>
+    <label>carry downed dreadnoughts to a repair dock</label>
+    <giverClass>Dreadnoughts40k.WorkGiver_CarryToDock</giverClass>
+    <workType>Doctor</workType>
+    <verb>carry</verb>
+    <gerund>carrying</gerund>
+    <priorityInType>61</priorityInType>
+    <directOrderable>false</directOrderable>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+
+  <!-- wounded dreadnoughts go to the dock before they go to bed -->
+  <ThinkTreeDef>
+    <defName>DN40k_DockWoundsTree</defName>
+    <insertTag>Humanlike_PostDuty</insertTag>
+    <insertPriority>50</insertPriority>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_ConditionalColonist">
+          <subNodes>
+            <li Class="ThinkNode_Tagger">
+              <tagToGive>RestingForMedicalReasons</tagToGive>
+              <subNodes>
+                <li Class="Dreadnoughts40k.JobGiver_DockRepair"><forWounds>true</forWounds></li>
+              </subNodes>
+            </li>
+          </subNodes>
+        </li>
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+  <!-- damaged dreadnoughts go to the dock before they go to work -->
+  <ThinkTreeDef>
+    <defName>DN40k_DockRepairTree</defName>
+    <insertTag>Humanlike_PreMain</insertTag>
+    <insertPriority>50</insertPriority>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_ConditionalColonist">
+          <subNodes>
+            <li Class="ThinkNode_Tagger">
+              <tagToGive>Misc</tagToGive>
+              <subNodes>
+                <li Class="Dreadnoughts40k.JobGiver_DockRepair"/>
+              </subNodes>
+            </li>
+          </subNodes>
+        </li>
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+</Defs>
