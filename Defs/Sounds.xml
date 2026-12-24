@@ -15,7 +15,7 @@
           <li Class="AudioGrain_Clip"><clipPath>DN40k/walk_step_3</clipPath></li>
           <li Class="AudioGrain_Clip"><clipPath>DN40k/walk_step_4</clipPath></li>
         </grains>
-        <volumeRange>13~16</volumeRange>
+        <volumeRange>18~21</volumeRange>
         <pitchRange>0.96~1.04</pitchRange>
         <distRange>20~55</distRange>
         <repeatMode>NeverTwice</repeatMode>
