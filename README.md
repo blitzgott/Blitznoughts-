@@ -8,12 +8,14 @@ A free RimWorld 1.7 mod that seals your dying colonists in iron and sends them b
 
 **[Download the latest version](https://github.com/blitzgott/Blitznoughts-/releases)** (pick the `Dreadnoughts40k` zip under Assets)
 
+If no version is listed there yet, use the green **Code** button above and choose **Download ZIP**. It holds the same mod, plus the pictures on this page.
+
 > **Still in development.** The newest features and the balance have not been played through in the game yet. Expect bugs and changing numbers, and back up your save first.
 
 ## Install
 
 1. Get [Harmony](https://github.com/pardeike/HarmonyRimWorld/releases/latest). No DLC is needed.
-2. Unzip the download into RimWorld's `Mods` folder, so that you get `Mods/Dreadnoughts40k/About`.
+2. Unzip the download into RimWorld's `Mods` folder, so that you get `Mods/Dreadnoughts40k/About`. If you used the Code button, rename the unzipped folder to `Dreadnoughts40k`.
 3. Turn on Harmony and Dreadnoughts 40k in the mod list, with Harmony first, and restart the game.
 
 To update, delete the old `Dreadnoughts40k` folder before you unzip the new one.
