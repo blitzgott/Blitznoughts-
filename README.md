@@ -49,7 +49,7 @@ All gear you fit shows on the walker.
 
 ## Sound
 
-Dreadnoughts have their own sounds for footsteps, weapons, the claw crush, the jump pack and energy shields.
+Dreadnoughts have their own sounds: hydraulic footsteps, guns that charge up before they fire, melee swings and hits, the claw crush, the jump pack and energy shields.
 
 ## Paint and options
 
@@ -61,8 +61,8 @@ Walker size and every weapon, accuracy, armor and health value can be changed un
 
 Some sounds use these recordings from Freesound, cut, repitched and mixed for this mod. All are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-- ["electric woosh"](https://freesound.org/s/446383/) by HadaHector, which includes "WOOSH WOBBLE.wav" by SkyernAklea: lightning claw
-- ["electric zap.aiff"](https://freesound.org/s/315918/) by bevibeldesign: lightning claw, power axe, shield breaking
+- ["electric woosh"](https://freesound.org/s/446383/) by HadaHector, which includes "WOOSH WOBBLE.wav" by SkyernAklea: lightning claw swing
+- ["electric zap.aiff"](https://freesound.org/s/315918/) by bevibeldesign: lightning claw and power axe hits, shield breaking
 - ["Headshot 2"](https://freesound.org/s/470586/) by SilverIllusionist: claw crush
 - ["glass.wav"](https://freesound.org/s/84536/) by cmusounddesign: shield breaking
 - ["Cracking/Crunching, A.wav"](https://freesound.org/s/333818/) by InspectorJ: claw crush

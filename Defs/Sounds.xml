@@ -179,8 +179,8 @@
     </subSounds>
   </SoundDef>
 
-  <!-- plays while the plasma cannon aims, and stops when it does. The game speeds it up or slows it down to fit the aim.
-       The recording lasts 3 seconds, the cannon's normal aim, and then goes silent for a while so that it doesn't start again -->
+  <!-- charging: each plays while its gun aims, and stops when it does. The game speeds it up or slows it down to fit the aim.
+       Each recording lasts as long as the gun's normal aim, and then goes silent for a while so that it doesn't start again -->
   <SoundDef>
     <defName>DN40k_PlasmaCharge</defName>
     <sustain>true</sustain>
@@ -195,6 +195,101 @@
           <li Class="AudioGrain_Clip"><clipPath>DN40k/plasma_cannon_charge_3s</clipPath></li>
         </grains>
         <volumeRange>28~28</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_AssaultCharge</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/assault_cannon_charge</clipPath></li>
+        </grains>
+        <volumeRange>20~20</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_FlamerCharge</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/heavy_flamer_charge</clipPath></li>
+        </grains>
+        <volumeRange>22~22</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_LascannonCharge</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/twin_lascannon_charge</clipPath></li>
+        </grains>
+        <volumeRange>20~20</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_MeltaCharge</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/multi_melta_charge</clipPath></li>
+        </grains>
+        <volumeRange>20~20</volumeRange>
+        <pitchRange>1~1</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_CycloneCharge</defName>
+    <sustain>true</sustain>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.12</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/cyclone_charge</clipPath></li>
+        </grains>
+        <volumeRange>20~20</volumeRange>
         <pitchRange>1~1</pitchRange>
       </li>
     </subSounds>
@@ -270,9 +365,9 @@
     </subSounds>
   </SoundDef>
 
-  <!-- blows that hit -->
+  <!-- blows: a swing for every blow, and a hit on top of it for each that lands. The hits start with a short silence, until the arm gets there -->
   <SoundDef>
-    <defName>DN40k_LightningClaw</defName>
+    <defName>DN40k_ClawSwing</defName>
     <context>MapOnly</context>
     <maxVoices>3</maxVoices>
     <maxSimultaneous>2</maxSimultaneous>
@@ -280,16 +375,17 @@
       <li>
         <muteWhenPaused>true</muteWhenPaused>
         <grains>
-          <li Class="AudioGrain_Clip"><clipPath>DN40k/lightning_claw</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/claw_swing_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/claw_swing_2</clipPath></li>
         </grains>
-        <volumeRange>38~38</volumeRange>
-        <pitchRange>0.97~1.03</pitchRange>
+        <volumeRange>28~28</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
       </li>
     </subSounds>
   </SoundDef>
 
   <SoundDef>
-    <defName>DN40k_PowerAxe</defName>
+    <defName>DN40k_AxeSwing</defName>
     <context>MapOnly</context>
     <maxVoices>3</maxVoices>
     <maxSimultaneous>2</maxSimultaneous>
@@ -297,16 +393,17 @@
       <li>
         <muteWhenPaused>true</muteWhenPaused>
         <grains>
-          <li Class="AudioGrain_Clip"><clipPath>DN40k/power_axe</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/axe_swing_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/axe_swing_2</clipPath></li>
         </grains>
-        <volumeRange>38~38</volumeRange>
-        <pitchRange>0.97~1.03</pitchRange>
+        <volumeRange>28~28</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
       </li>
     </subSounds>
   </SoundDef>
 
   <SoundDef>
-    <defName>DN40k_IronFist</defName>
+    <defName>DN40k_FistSwing</defName>
     <context>MapOnly</context>
     <maxVoices>3</maxVoices>
     <maxSimultaneous>2</maxSimultaneous>
@@ -314,10 +411,65 @@
       <li>
         <muteWhenPaused>true</muteWhenPaused>
         <grains>
-          <li Class="AudioGrain_Clip"><clipPath>DN40k/iron_fist</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/fist_swing_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/fist_swing_2</clipPath></li>
+        </grains>
+        <volumeRange>28~28</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_ClawHit</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/claw_hit_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/claw_hit_2</clipPath></li>
         </grains>
         <volumeRange>38~38</volumeRange>
-        <pitchRange>0.97~1.03</pitchRange>
+        <pitchRange>0.95~1.05</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_AxeHit</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/axe_hit_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/axe_hit_2</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>DN40k_FistHit</defName>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <muteWhenPaused>true</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/fist_hit_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>DN40k/fist_hit_2</clipPath></li>
+        </grains>
+        <volumeRange>38~38</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
       </li>
     </subSounds>
   </SoundDef>

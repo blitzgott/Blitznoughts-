@@ -209,6 +209,7 @@
         <!-- the salvo has its own places to land; the game only wants to see this on anything that explodes -->
         <forcedMissRadius>1.5</forcedMissRadius>
         <soundCast>DN40k_CycloneMissile</soundCast>
+        <soundAiming>DN40k_CycloneCharge</soundAiming>
         <targetParams><canTargetLocations>true</canTargetLocations></targetParams>
       </li>
     </verbs>
